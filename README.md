@@ -1,2 +1,2 @@
 # prediction_group_handbook
-Handbook for UoM Prediction Modelling and Causal Inference Research Group
+Handbook for the Prediction Modelling and Causal Inference Research Group based at the University of Manchester
